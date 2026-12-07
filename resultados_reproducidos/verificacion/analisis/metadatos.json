@@ -1,0 +1,58 @@
+{
+  "_descripcion": "Resultado técnico del análisis: resume conteos, comprobaciones, fuentes, entorno y huellas de los CSV y gráficos generados.",
+  "resumen": {
+    "ensayos": 420,
+    "operaciones": 1860,
+    "exitos": 1737,
+    "fallos": 123,
+    "fallos_sin_inicio": 71,
+    "fallos_iniciados": 52,
+    "reintentos_reales": 138
+  },
+  "comprobaciones": {
+    "integridad_codigo_y_datos": true,
+    "contabilidad_fases_y_trazas": true,
+    "confirmaciones_en_historial": true,
+    "controles_comparables": true
+  },
+  "fuentes": [
+    {
+      "campana": "original_20261123",
+      "ruta": "C:\\Users\\Camil\\PycharmProjects\\HybridQuantumCoordination\\versiones\\v4_replicacion\\resultados\\validacion_w_final_20261123",
+      "ensayos": 300,
+      "operaciones": 1500,
+      "manifest_sha256": "1e336da145cd3e8a0f4d8bf82e2fe9ba575bcc7f8c85395e53989d05685d39fc"
+    },
+    {
+      "campana": "complementos",
+      "ruta": "C:\\Users\\Camil\\PycharmProjects\\HybridQuantumCoordination\\reproducibilidad\\datos",
+      "ensayos": 120,
+      "operaciones": 360,
+      "manifest_sha256": "7c08d4c9a8e7a3c2ce0aeaeca04f3ea6ae119dfbc7fd550d21dcb10ca538ac34"
+    }
+  ],
+  "entorno": {
+    "python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
+    "plataforma": "Windows-11-10.0.26200-SP0",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4"
+  },
+  "script_sha256": "a0aa70ac7fa25fff5455b861c693002e968ee7517783ebbca589daf0216ed96f",
+  "archivos_generados_sha256": {
+    "graficos/01_tiempos_ideal_1.png": "b0256ff9b44ad6b83a7ce020c7753f15d48b80465491f8e8ef77a9ac6dff08c3",
+    "graficos/02_amortizacion.png": "04491c3cb0bd70a7a78eeebd496b24d75a1f547b0feeabf92b6fe8f7577c36b1",
+    "graficos/03_comunicacion_ideal_10.png": "c0d9f48fe4bb3a747485c22ba3b09e604705d2416c447b2c01ab9ecfb3458b25",
+    "graficos/04_exito_y_perdidas.png": "3039b6f7dd84b1a9fc10d62b3d73427a1633d9b2784e23ad239438fcaf0c22d1",
+    "graficos/05_latencias_por_semilla.png": "7b3d6db557b7f2051768d8d2c8eda859475d3bec1c96c2da5de70a4ab4197153",
+    "graficos/06_recursos_y_reintentos.png": "38a1e466d80f5180a3e7122b9b75d54a4d6b9cb93e7bd5efbb7536450f8f4863",
+    "tablas/comparaciones_clasico_hibrido.csv": "d21d7dfc48695a16c8473a0201df9f1c6fd9b4cd4d5f4ec5c993c28c8fc01a23",
+    "tablas/comparaciones_escenarios_controlados.csv": "b3d66d254b761959ad7f97db1f450a0500ac45c1d7b0976f3ed10403aa551d29",
+    "tablas/condiciones_experimentales.csv": "5538286df177136aaf1c31547acabe6f6843e7fb1dd7e62f0cec12bab4d88039",
+    "tablas/costos_por_fase.csv": "3db6e9b9da05e388aba98d29dc4163a67decdd53ab2f4223329cdf841cc1e970",
+    "tablas/ensayos_procesados.csv": "c9f13db265476b3bbc50359ea99364107221a9d01b2d4cf23c19707968729dfe",
+    "tablas/estadisticos_por_grupo.csv": "b5ba9638bc92554d4150a541faa2931336b06b14ab966d0c4bfa9467c0f7d80b",
+    "tablas/fallos_por_motivo.csv": "82793aaae2648331de6ad50ff628711a13a9f1e8586340d40f360018a8821143",
+    "tablas/operaciones_procesadas.csv": "8f64d43213de0eb49a0898603c0f2c672edecb486b42449f66d4460fdd7ff162",
+    "tablas/recursos_y_reintentos.csv": "bc726a5821758e3d4efe6ec196a4157334d1ff5175abc0ad2c1f2552e9dfc8b7"
+  }
+}

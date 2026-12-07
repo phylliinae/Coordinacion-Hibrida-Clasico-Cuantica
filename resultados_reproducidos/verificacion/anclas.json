@@ -1,0 +1,68 @@
+{
+  "fuente": "/mnt/c/Users/Camil/PycharmProjects/HybridQuantumCoordination/versiones/v4_replicacion/resultados/validacion_w_final_20261123/resultados.json",
+  "repositorio": "/mnt/c/Users/Camil/PycharmProjects/HybridQuantumCoordination",
+  "alcance": "Seis diccionarios de resultados ideal_1/1000, excluidos solo escenario y ensayo. No compara eventos ni reproduce la campaña completa.",
+  "campos_excluidos": [
+    "escenario",
+    "ensayo"
+  ],
+  "anclas": 6,
+  "comparaciones_completadas": 6,
+  "casos": [
+    {
+      "modelo": "lider_unico",
+      "tecnologia": "clasico",
+      "semilla": 1000,
+      "escenario": "ideal_1",
+      "ensayo_fuente": 0,
+      "coincide": true,
+      "diferencias": []
+    },
+    {
+      "modelo": "lider_unico",
+      "tecnologia": "hibrido",
+      "semilla": 1000,
+      "escenario": "ideal_1",
+      "ensayo_fuente": 10,
+      "coincide": true,
+      "diferencias": []
+    },
+    {
+      "modelo": "multilider",
+      "tecnologia": "clasico",
+      "semilla": 1000,
+      "escenario": "ideal_1",
+      "ensayo_fuente": 20,
+      "coincide": true,
+      "diferencias": []
+    },
+    {
+      "modelo": "multilider",
+      "tecnologia": "hibrido",
+      "semilla": 1000,
+      "escenario": "ideal_1",
+      "ensayo_fuente": 30,
+      "coincide": true,
+      "diferencias": []
+    },
+    {
+      "modelo": "leaderless",
+      "tecnologia": "clasico",
+      "semilla": 1000,
+      "escenario": "ideal_1",
+      "ensayo_fuente": 40,
+      "coincide": true,
+      "diferencias": []
+    },
+    {
+      "modelo": "leaderless",
+      "tecnologia": "hibrido",
+      "semilla": 1000,
+      "escenario": "ideal_1",
+      "ensayo_fuente": 50,
+      "coincide": true,
+      "diferencias": []
+    }
+  ],
+  "todos_coinciden": true
+}

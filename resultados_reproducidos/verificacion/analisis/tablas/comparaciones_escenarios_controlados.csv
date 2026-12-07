@@ -1,0 +1,85 @@
+﻿escenario_base,escenario_contraste,parametro_modificado,modelo,tecnologia,indicador,unidad,ensayos_base,ensayos_contraste,solicitadas_base,solicitadas_contraste,exitos_base,exitos_contraste,valor_base,valor_contraste,diferencia_absoluta,diferencia_puntos_porcentuales,diferencia_porcentual
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,clasico,proporción de escrituras confirmadas,proporción,10,10,30,30,30,30,1.0,1.0,0.0,0.0,0.0
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,clasico,latencia de escrituras exitosas,µs/escritura exitosa,10,10,30,30,30,30,35.2,35.2,0.0,,0.0
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,clasico,"arranque, incluido el fallido",µs/ensayo,10,10,30,30,30,30,35.0,35.0,0.0,,0.0
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,clasico,mensajes clásicos,envíos/ensayo,10,10,30,30,30,30,53.0,53.0,0.0,,0.0
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,clasico,subsistemas emitidos,subsistemas/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,clasico,rondas acumuladas,rondas/ensayo,10,10,30,30,30,30,17.0,17.0,0.0,,0.0
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,clasico,reintentos reales,reintentos/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,hibrido,proporción de escrituras confirmadas,proporción,10,10,30,30,30,24,1.0,0.8,-0.19999999999999996,-19.999999999999996,-19.999999999999996
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,hibrido,latencia de escrituras exitosas,µs/escritura exitosa,10,10,30,30,30,24,35.2,35.2,0.0,,0.0
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,hibrido,"arranque, incluido el fallido",µs/ensayo,10,10,30,30,30,24,52.7,1043.48,990.78,,1880.0379506641366
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,hibrido,mensajes clásicos,envíos/ensayo,10,10,30,30,30,24,90.0,92.0,2.0,,2.2222222222222223
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,hibrido,subsistemas emitidos,subsistemas/ensayo,10,10,30,30,30,24,5.0,9.0,4.0,,80.0
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,hibrido,rondas acumuladas,rondas/ensayo,10,10,30,30,30,24,20.0,19.2,-0.8000000000000007,,-4.0000000000000036
+ideal_3,perdidas_3,atenuacion_db_m,lider_unico,hibrido,reintentos reales,reintentos/ensayo,10,10,30,30,30,24,0.0,0.8,0.8,,
+ideal_3,perdidas_3,atenuacion_db_m,multilider,clasico,proporción de escrituras confirmadas,proporción,10,10,30,30,30,30,1.0,1.0,0.0,0.0,0.0
+ideal_3,perdidas_3,atenuacion_db_m,multilider,clasico,latencia de escrituras exitosas,µs/escritura exitosa,10,10,30,30,30,30,32.800000000000004,32.800000000000004,0.0,,0.0
+ideal_3,perdidas_3,atenuacion_db_m,multilider,clasico,"arranque, incluido el fallido",µs/ensayo,10,10,30,30,30,30,50.2,50.2,0.0,,0.0
+ideal_3,perdidas_3,atenuacion_db_m,multilider,clasico,mensajes clásicos,envíos/ensayo,10,10,30,30,30,30,62.6,62.6,0.0,,0.0
+ideal_3,perdidas_3,atenuacion_db_m,multilider,clasico,subsistemas emitidos,subsistemas/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+ideal_3,perdidas_3,atenuacion_db_m,multilider,clasico,rondas acumuladas,rondas/ensayo,10,10,30,30,30,30,19.0,19.0,0.0,,0.0
+ideal_3,perdidas_3,atenuacion_db_m,multilider,clasico,reintentos reales,reintentos/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+ideal_3,perdidas_3,atenuacion_db_m,multilider,hibrido,proporción de escrituras confirmadas,proporción,10,10,30,30,30,21,1.0,0.7,-0.30000000000000004,-30.000000000000004,-30.000000000000004
+ideal_3,perdidas_3,atenuacion_db_m,multilider,hibrido,latencia de escrituras exitosas,µs/escritura exitosa,10,10,30,30,30,21,32.800000000000004,32.800000000000004,0.0,,0.0
+ideal_3,perdidas_3,atenuacion_db_m,multilider,hibrido,"arranque, incluido el fallido",µs/ensayo,10,10,30,30,30,21,85.6,1665.15,1579.5500000000002,,1845.2686915887855
+ideal_3,perdidas_3,atenuacion_db_m,multilider,hibrido,mensajes clásicos,envíos/ensayo,10,10,30,30,30,21,121.4,116.7,-4.700000000000003,,-3.871499176276773
+ideal_3,perdidas_3,atenuacion_db_m,multilider,hibrido,subsistemas emitidos,subsistemas/ensayo,10,10,30,30,30,21,9.0,14.2,5.199999999999999,,57.777777777777764
+ideal_3,perdidas_3,atenuacion_db_m,multilider,hibrido,rondas acumuladas,rondas/ensayo,10,10,30,30,30,21,25.0,23.1,-1.8999999999999986,,-7.599999999999994
+ideal_3,perdidas_3,atenuacion_db_m,multilider,hibrido,reintentos reales,reintentos/ensayo,10,10,30,30,30,21,0.0,1.3,1.3,,
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,clasico,proporción de escrituras confirmadas,proporción,10,10,30,30,30,30,1.0,1.0,0.0,0.0,0.0
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,clasico,latencia de escrituras exitosas,µs/escritura exitosa,10,10,30,30,30,30,75.2,75.2,0.0,,0.0
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,clasico,"arranque, incluido el fallido",µs/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,clasico,mensajes clásicos,envíos/ensayo,10,10,30,30,30,30,105.2,105.2,0.0,,0.0
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,clasico,subsistemas emitidos,subsistemas/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,clasico,rondas acumuladas,rondas/ensayo,10,10,30,30,30,30,30.0,30.0,0.0,,0.0
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,clasico,reintentos reales,reintentos/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,hibrido,proporción de escrituras confirmadas,proporción,10,10,30,30,30,14,1.0,0.4666666666666667,-0.5333333333333333,-53.333333333333336,-53.333333333333336
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,hibrido,latencia de escrituras exitosas,µs/escritura exitosa,10,10,30,30,30,14,129.9,1558.1285714285714,1428.2285714285713,,1099.4831188826568
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,hibrido,"arranque, incluido el fallido",µs/ensayo,10,10,30,30,30,14,0.0,0.0,0.0,,
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,hibrido,mensajes clásicos,envíos/ensayo,10,10,30,30,30,14,315.2,298.7,-16.5,,-5.234771573604061
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,hibrido,subsistemas emitidos,subsistemas/ensayo,10,10,30,30,30,14,36.0,52.8,16.799999999999997,,46.66666666666666
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,hibrido,rondas acumuladas,rondas/ensayo,10,10,30,30,30,14,57.0,56.7,-0.29999999999999716,,-0.5263157894736792
+ideal_3,perdidas_3,atenuacion_db_m,leaderless,hibrido,reintentos reales,reintentos/ensayo,10,10,30,30,30,14,0.0,5.7,5.7,,
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,clasico,proporción de escrituras confirmadas,proporción,10,10,30,30,30,30,1.0,1.0,0.0,0.0,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,clasico,latencia de escrituras exitosas,µs/escritura exitosa,10,10,30,30,30,30,35.2,35.2,0.0,,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,clasico,"arranque, incluido el fallido",µs/ensayo,10,10,30,30,30,30,35.0,35.0,0.0,,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,clasico,mensajes clásicos,envíos/ensayo,10,10,30,30,30,30,53.0,53.0,0.0,,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,clasico,subsistemas emitidos,subsistemas/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,clasico,rondas acumuladas,rondas/ensayo,10,10,30,30,30,30,17.0,17.0,0.0,,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,clasico,reintentos reales,reintentos/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,hibrido,proporción de escrituras confirmadas,proporción,10,10,30,30,15,24,0.5,0.8,0.30000000000000004,30.000000000000004,60.00000000000001
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,hibrido,latencia de escrituras exitosas,µs/escritura exitosa,10,10,30,30,15,24,35.2,35.2,0.0,,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,hibrido,"arranque, incluido el fallido",µs/ensayo,10,10,30,30,15,24,529.65,1043.48,513.83,,97.01312187293497
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,hibrido,mensajes clásicos,envíos/ensayo,10,10,30,30,15,24,55.2,92.0,36.8,,66.66666666666666
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,hibrido,subsistemas emitidos,subsistemas/ensayo,10,10,30,30,15,24,5.0,9.0,4.0,,80.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,hibrido,rondas acumuladas,rondas/ensayo,10,10,30,30,15,24,12.0,19.2,7.199999999999999,,59.99999999999999
+perdidas_3_un_intento,perdidas_3,maximo_intentos,lider_unico,hibrido,reintentos reales,reintentos/ensayo,10,10,30,30,15,24,0.0,0.8,0.8,,
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,clasico,proporción de escrituras confirmadas,proporción,10,10,30,30,30,30,1.0,1.0,0.0,0.0,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,clasico,latencia de escrituras exitosas,µs/escritura exitosa,10,10,30,30,30,30,32.800000000000004,32.800000000000004,0.0,,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,clasico,"arranque, incluido el fallido",µs/ensayo,10,10,30,30,30,30,50.2,50.2,0.0,,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,clasico,mensajes clásicos,envíos/ensayo,10,10,30,30,30,30,62.6,62.6,0.0,,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,clasico,subsistemas emitidos,subsistemas/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,clasico,rondas acumuladas,rondas/ensayo,10,10,30,30,30,30,19.0,19.0,0.0,,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,clasico,reintentos reales,reintentos/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,hibrido,proporción de escrituras confirmadas,proporción,10,10,30,30,9,21,0.3,0.7,0.39999999999999997,40.0,133.33333333333334
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,hibrido,latencia de escrituras exitosas,µs/escritura exitosa,10,10,30,30,9,21,32.800000000000004,32.800000000000004,0.0,,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,hibrido,"arranque, incluido el fallido",µs/ensayo,10,10,30,30,9,21,736.8,1665.15,928.3500000000001,,125.99755700325736
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,hibrido,mensajes clásicos,envíos/ensayo,10,10,30,30,9,21,58.3,116.7,58.400000000000006,,100.17152658662094
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,hibrido,subsistemas emitidos,subsistemas/ensayo,10,10,30,30,9,21,7.0,14.2,7.199999999999999,,102.85714285714285
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,hibrido,rondas acumuladas,rondas/ensayo,10,10,30,30,9,21,11.3,23.1,11.8,,104.42477876106194
+perdidas_3_un_intento,perdidas_3,maximo_intentos,multilider,hibrido,reintentos reales,reintentos/ensayo,10,10,30,30,9,21,0.0,1.3,1.3,,
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,clasico,proporción de escrituras confirmadas,proporción,10,10,30,30,30,30,1.0,1.0,0.0,0.0,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,clasico,latencia de escrituras exitosas,µs/escritura exitosa,10,10,30,30,30,30,75.2,75.2,0.0,,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,clasico,"arranque, incluido el fallido",µs/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,clasico,mensajes clásicos,envíos/ensayo,10,10,30,30,30,30,105.2,105.2,0.0,,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,clasico,subsistemas emitidos,subsistemas/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,clasico,rondas acumuladas,rondas/ensayo,10,10,30,30,30,30,30.0,30.0,0.0,,0.0
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,clasico,reintentos reales,reintentos/ensayo,10,10,30,30,30,30,0.0,0.0,0.0,,
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,hibrido,proporción de escrituras confirmadas,proporción,10,10,30,30,4,14,0.13333333333333333,0.4666666666666667,0.33333333333333337,33.333333333333336,250.00000000000003
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,hibrido,latencia de escrituras exitosas,µs/escritura exitosa,10,10,30,30,4,14,129.10000000000002,1558.1285714285714,1429.0285714285715,,1106.9160119508686
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,hibrido,"arranque, incluido el fallido",µs/ensayo,10,10,30,30,4,14,0.0,0.0,0.0,,
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,hibrido,mensajes clásicos,envíos/ensayo,10,10,30,30,4,14,149.2,298.7,149.5,,100.20107238605898
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,hibrido,subsistemas emitidos,subsistemas/ensayo,10,10,30,30,4,14,23.0,52.8,29.799999999999997,,129.56521739130432
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,hibrido,rondas acumuladas,rondas/ensayo,10,10,30,30,4,14,27.6,56.7,29.1,,105.43478260869564
+perdidas_3_un_intento,perdidas_3,maximo_intentos,leaderless,hibrido,reintentos reales,reintentos/ensayo,10,10,30,30,4,14,0.0,5.7,5.7,,

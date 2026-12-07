@@ -1,0 +1,10 @@
+﻿escenario,modelo,tecnologia,motivo,operacion_iniciada,operaciones
+perdidas_3,lider_unico,hibrido,seleccion_roles_agotada,False,6
+perdidas_3,multilider,hibrido,seleccion_roles_agotada,False,9
+perdidas_3,leaderless,hibrido,seleccion_agotada,True,16
+fallo_fuente,lider_unico,hibrido,seleccion_roles_agotada,False,10
+fallo_fuente,multilider,hibrido,seleccion_roles_agotada,False,10
+fallo_fuente,leaderless,hibrido,seleccion_agotada,True,10
+perdidas_3_un_intento,lider_unico,hibrido,seleccion_roles_agotada,False,15
+perdidas_3_un_intento,multilider,hibrido,seleccion_roles_agotada,False,21
+perdidas_3_un_intento,leaderless,hibrido,seleccion_agotada,True,26

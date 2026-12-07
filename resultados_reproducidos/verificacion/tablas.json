@@ -1,0 +1,42 @@
+{
+  "coinciden": true,
+  "grupos_comprobados": 42,
+  "valores_comprobados": 588,
+  "semillas_por_grupo": 10,
+  "fuentes": [
+    {
+      "archivo": "C:\\Users\\Camil\\PycharmProjects\\HybridQuantumCoordination\\versiones\\v4_replicacion\\resultados\\validacion_w_final_20261123\\resultados.json",
+      "sha256": "f82855b71e24e09344e6f050d9635b6d6621639c4f88700c6949244b30f2bbef",
+      "grupos": 30,
+      "ensayos": 300,
+      "operaciones": 1500
+    },
+    {
+      "archivo": "C:\\Users\\Camil\\PycharmProjects\\HybridQuantumCoordination\\reproducibilidad\\datos\\resultados.json",
+      "sha256": "b0f884b291ef23b594febde63b8e36f4c96a18853c9c2255e0900df1f3549154",
+      "grupos": 12,
+      "ensayos": 120,
+      "operaciones": 360
+    }
+  ],
+  "csv": {
+    "archivo": "C:\\Users\\Camil\\PycharmProjects\\HybridQuantumCoordination\\resultados_reproducidos\\verificacion\\analisis\\tablas\\estadisticos_por_grupo.csv",
+    "sha256": "b5ba9638bc92554d4150a541faa2931336b06b14ab966d0c4bfa9467c0f7d80b",
+    "filas_comprobadas": 42,
+    "grupos_unicos": 42,
+    "indicadores_media_y_de": [
+      "latencia_operaciones_us",
+      "arranque_us",
+      "mensajes_clasicos",
+      "subsistemas_emitidos",
+      "rondas"
+    ],
+    "conteos": [
+      "ensayos",
+      "solicitadas",
+      "exitos",
+      "fallos"
+    ],
+    "valores_comprobados": 588
+  }
+}

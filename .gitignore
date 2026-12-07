@@ -17,5 +17,4 @@ __pycache__/
 /versiones/v4_replicacion/resultados/ejecuciones/
 
 # Productos nuevos de reproducibilidad y posibles cachés locales de Matplotlib.
-/resultados_reproducidos/
 .matplotlib/
