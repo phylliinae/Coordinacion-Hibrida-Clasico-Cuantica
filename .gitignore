@@ -1,0 +1,21 @@
+# Entorno local y configuración del editor.
+/.venv/
+/.idea/
+
+# Cachés y artefactos de compilación o empaquetado de Python.
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+*.egg-info/
+
+# Ejecuciones personales de las versiones; se conservan los lotes publicados de v3.
+/versiones/v2_prioridades/resultados/ejecuciones_locales/
+/versiones/v3_coordinacion_distribuida/resultados/nuevos/*
+!/versiones/v3_coordinacion_distribuida/resultados/nuevos/cuatro_modelos_20261119/
+!/versiones/v3_coordinacion_distribuida/resultados/nuevos/verificacion_refactorizacion/
+/versiones/v4_replicacion/resultados/ejecuciones/
+
+# Productos nuevos de reproducibilidad y posibles cachés locales de Matplotlib.
+/resultados_reproducidos/
+.matplotlib/

@@ -1,0 +1,39 @@
+{
+  "sequence": "1.3.1",
+  "unidades": "ps",
+  "codigo_sha256": {
+    "versiones\\v4_replicacion\\entrelazamiento\\almacenamiento.py": "a8650fe90cb79c9a07e02820706218ab979a159ef9a9d5fe2cce9f25775f7763",
+    "versiones\\v4_replicacion\\entrelazamiento\\configuracion.py": "d7e640b3ed327952be9e7eb5e49320dc17da4a8e8cef71b553bfcb2818f74066",
+    "versiones\\v4_replicacion\\entrelazamiento\\consola.py": "e748d0e392cb644e2515a5fa54ba0150f602d6cd9d2bc973fb2b823f755aeaba",
+    "versiones\\v4_replicacion\\entrelazamiento\\escrituras.py": "8d1bd29ee66df5da0ddf5c3435993a8df83312ed271af0b24209aab757ac7588",
+    "versiones\\v4_replicacion\\entrelazamiento\\red.py": "148ac142b88bd8cef32795c19ee65f4f7356c3f94b04ffc09144c50db1db3418",
+    "versiones\\v4_replicacion\\entrelazamiento\\resultados.py": "1c57e9db7bf8e5a17fa84864ce8885cfcf228fdb00787ce0608e2c9f15019721",
+    "versiones\\v4_replicacion\\entrelazamiento\\seleccion.py": "84e9c51c04a50401ae720b2d2e4db5a54a43760c9e7b607765e7704b51cd15e0",
+    "versiones\\v4_replicacion\\entrelazamiento\\simulacion.py": "f56c75f426a64bb2acdcb558d2790232e5e4b2567a81cdb31281134b7405e557",
+    "versiones\\v4_replicacion\\entrelazamiento\\__init__.py": "b2b60829bb12809e8f14dc7c6354e903c46a9d7525cb8699ab6e1cddd32d0406",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\consola.py": "d428245c360c2f5ad67f96f7be589a0de19c306372779449d67e8a9032be7589",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\controles.py": "eadb016d28e839bd79219a9bd377759910636e18c6866a8426bf265c84ee8d9f",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\experimentos.py": "0bacdf55d0f42f9289ffaaa34bf244cbf13056851f82cd9b1aebc611f0a769ce",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\__init__.py": "169d7a6ad15794e93aefd4e1f23223379bd77d201a852aed05ad3f9ff75baa2c",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\__main__.py": "22a1e996842d1aa4042c369ed7fc5cd7083de18340c5c78454d61076ddd83b11",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\candidato_unico\\clasico.py": "c00998471b2ccbdf4df1e73e8a393c53f0b7bd303998fa075a6d7019292c54b9",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\candidato_unico\\hibrido.py": "e4f6ebe3b5be39a891132671a556510dc48d92404a8531aa36092da3c1879189",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\candidato_unico\\__init__.py": "d3980cd257aa361a2e115751b01a6f0cdeb1a25f9abd8056d93c41368d434bb9",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\comun\\configuracion.py": "b102b2c58f816f7af31ef67dc1cf7d82b506885117509100a00b78a05173521e",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\comun\\protocolos.py": "dc00fca3d3d1c272d4028ac88ccc54b41f2c9b1e600ab753c1aa01020e36c0cb",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\comun\\recursos.py": "25847151e6c9adc534fcc0b262bc2049098fa565f1a8cc1e439829130929038a",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\comun\\resultados.py": "118352582a08719a1c85d2027a47342c6ad0e59472b49dfe57e6fd1a7ef5ae4d",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\comun\\simulacion.py": "0f5376e3bca90903eb9da03df37839171c33abaa07faa78c78807239d06f66ec",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\comun\\__init__.py": "f15894ecae1a021f7937b50d4250744857419af2348c2a51cb0099656abd864d",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\multiples_candidatos\\clasico.py": "73032ba63e82586b18000c34706ba4ffd443c4bac940bae4489255e6868dd82f",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\multiples_candidatos\\hibrido.py": "24344a3a76de7847393510569caa443248a6bc89a820485a4d6d034af6690375",
+    "versiones\\v3_coordinacion_distribuida\\coordinacion\\multiples_candidatos\\__init__.py": "e19d4fc91c8f4c2e70a59f8b80bc3d98f9eae60a4da2f1e5fd84bbaec75863c1"
+  },
+  "resultados_sha256": {
+    "eventos.jsonl.gz": "6a41b3768abd526dc997bec9ddd7488dbf12c83f73f5947f55a69bb1ab98356a",
+    "INFORME.md": "c84074051b56105b750c84aa5e7237b4a3a0fbd61e3760022e07f61d577c5980",
+    "operaciones.csv": "0c0e645a503d54b182cdb8ff04d7fb388c3ae66f82770f2b0aa9afdfc2108eef",
+    "resultados.json": "b0f884b291ef23b594febde63b8e36f4c96a18853c9c2255e0900df1f3549154",
+    "resumen.csv": "86067cf0a55651460e20dfd2ff0691b04f52cfd45f2369df4e2872085c517f82"
+  }
+}

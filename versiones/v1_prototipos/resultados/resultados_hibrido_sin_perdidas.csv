@@ -1,0 +1,4 @@
+﻿nodos,medicion_valida,lider,lider_medido,transmision_cuantica_exitosa,fotones_enviados,fotones_recibidos,fotones_perdidos,mensajes_enviados,mensajes_recibidos,latencia_clasica,tiempo_final_simulacion,distancia_cuantica,atenuacion_cuantica,tiempo_propagacion_cuantica
+3,True,B,B,True,2,2,0,2,2,1000050001,1000050001,10,0.0,50000
+5,True,C,C,True,4,4,0,4,4,1000050001,1000050001,10,0.0,50000
+7,True,E,E,True,6,6,0,6,6,1000050001,1000050001,10,0.0,50000

@@ -1,0 +1,7 @@
+scenario,mode,nodes,runs,successes,success_rate,success_wilson95_low,success_wilson95_high,mean_latency_successes_ps,winner_counts_json,theory_kind,theory_success_per_round,theory_success_with_retry_budget,mean_classical_sent,mean_classical_received,mean_photons_sent,mean_photons_received,mean_photons_lost_inferred,mean_generation_attempts,mean_generation_failures,mean_resources_prepared,mean_entangled_resources_fully_distributed,mean_resources_consumed,mean_measurements,mean_retries
+scaling,classical_rank,2,100,100,1.0,0.9630065017930143,1,10000000,"{""n0"": 47, ""n1"": 53}",lower_bound,0.9999999997671694,1.0,4,4,0,0,0,0,0,0,0,0,0,0
+scaling,classical_rank,3,100,100,1.0,0.9630065017930143,1,10000000,"{""n0"": 35, ""n1"": 29, ""n2"": 36}",lower_bound,0.9999999993015081,1.0,12,12,0,0,0,0,0,0,0,0,0,0
+scaling,classical_rank,4,100,100,1.0,0.9630065017930143,1,10000000,"{""n0"": 32, ""n1"": 27, ""n2"": 21, ""n3"": 20}",lower_bound,0.9999999986030161,1.0,24,24,0,0,0,0,0,0,0,0,0,0
+scaling,w,2,100,100,1.0,0.9630065017930143,1,21000000,"{""n0"": 47, ""n1"": 53}",prediction,1.0,1.0,8,8,2,2,0,1,0,1,1,1,2,0
+scaling,w,3,100,100,1.0,0.9630065017930143,1,21000000,"{""n0"": 33, ""n1"": 27, ""n2"": 40}",prediction,1.0,1.0,21,21,3,3,0,1,0,1,1,1,3,0
+scaling,w,4,100,100,1.0,0.9630065017930143,1,21000000,"{""n0"": 28, ""n1"": 31, ""n2"": 24, ""n3"": 17}",prediction,1.0,1.0,40,40,4,4,0,1,0,1,1,1,4,0

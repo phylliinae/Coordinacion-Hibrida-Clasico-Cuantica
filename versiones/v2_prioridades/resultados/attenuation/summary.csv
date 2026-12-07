@@ -1,0 +1,9 @@
+nodes,mode,scenario,runs,successes,mean_latency_successes_ps,mean_classical_sent,mean_photons_sent
+3,classical,attenuation,20,20,10000000,12,0
+3,hybrid,attenuation,20,0,,2.3,48
+5,classical,attenuation,20,20,10000000,40,0
+5,hybrid,attenuation,20,0,,5.4,160
+7,classical,attenuation,20,20,10000000,84,0
+7,hybrid,attenuation,20,0,,3.6,336
+10,classical,attenuation,20,20,10000000,180,0
+10,hybrid,attenuation,20,0,,5.4,720

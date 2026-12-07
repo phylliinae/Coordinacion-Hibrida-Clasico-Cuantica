@@ -1,0 +1,7 @@
+﻿nodos,lider,eleccion_completada,mensajes_enviados,mensajes_recibidos,latencia
+3,C,True,12,12,2000000000
+5,E,True,40,40,2000000000
+7,G,True,84,84,2000000000
+10,J,True,180,180,2000000000
+15,O,True,420,420,2000000000
+20,T,True,760,760,2000000000

@@ -1,0 +1,9 @@
+nodes,mode,scenario,runs,successes,mean_latency_successes_ps,mean_classical_sent,mean_photons_sent
+3,classical,ideal,10,10,10000000,12,0
+3,hybrid,ideal,10,10,10087500,6,48
+5,classical,ideal,10,10,10000000,40,0
+5,hybrid,ideal,10,10,10087500,20,160
+7,classical,ideal,10,10,10000000,84,0
+7,hybrid,ideal,10,10,10087500,42,336
+10,classical,ideal,10,10,10000000,180,0
+10,hybrid,ideal,10,10,10087500,90,720
