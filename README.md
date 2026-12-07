@@ -69,3 +69,11 @@ Las herramientas de [reproducibilidad](reproducibilidad/README.md) permiten repe
 ```
 
 La guía del módulo describe los scripts de `reproducibilidad/scripts/`, las fuentes de datos y los flujos de trabajo. Las pruebas de esas herramientas se encuentran en `reproducibilidad/pruebas/`, separadas de las pruebas de mecanismos que ejecuta `verificar.py`.
+
+## Uso de herramientas de inteligencia artificial
+
+Durante el desarrollo de este repositorio se utilizó OpenAI Codex como herramienta de apoyo para la implementación, revisión, refactorización, limpieza y documentación del código.
+
+Su utilización estuvo acompañada de un proceso continuo de supervisión, retroalimentación y verificación por parte de la autora, procurando que las modificaciones fueran coherentes con los fundamentos teóricos, las decisiones metodológicas y los objetivos de la investigación.
+
+Las propuestas generadas fueron revisadas, corregidas o descartadas según su pertinencia, considerando tanto la coherencia conceptual como el funcionamiento de la implementación. De esta manera, el uso de inteligencia artificial constituyó un recurso de apoyo al desarrollo, sin sustituir el criterio técnico ni la responsabilidad de la autora sobre el contenido del repositorio.
